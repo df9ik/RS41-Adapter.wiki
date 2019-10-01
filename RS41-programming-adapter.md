@@ -1,7 +1,6 @@
 For programming the Radiosonde RS41 you need a adapter from the ST-Link plug (2.5mm) to the sondes plug (2mm).
 
-I use this parts from my favourite seller:
-1 highquality Board (Aisler, see below)
+I use this parts from my favourite seller:1 highquality Board (Aisler, see below)
 1 connector 2,5mm 5x2 (Reichelt Order BL 2X05G7 2,54)
 1 connector 2mm 5x2 (RS Order 144-8150, Reichelt Order MPE 156-3-010)
 
