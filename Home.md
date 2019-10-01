@@ -8,4 +8,9 @@ Note: They have no shipping costs and send worldwide! You have to order at least
 
 The board was created with target. The connectors are not ideal, but ok. I ordered them at Reichelt Elektronik http://reichelt.de If you found a better connector, please let me know (incl. ordering info)
 
+![20190603_232722](https://user-images.githubusercontent.com/25850869/65999161-27308380-e49d-11e9-8fc5-3dc48a720779.jpg)
+![20191001_222037](https://user-images.githubusercontent.com/25850869/65999162-27308380-e49d-11e9-90ec-d10b57aa4066.jpg)
+![20191001_222103](https://user-images.githubusercontent.com/25850869/65999163-27308380-e49d-11e9-8193-2a2c62bb5f04.jpg)
+![20191001_222130](https://user-images.githubusercontent.com/25850869/65999164-27c91a00-e49d-11e9-9673-7ba773541a48.jpg)
+
 Have fun
